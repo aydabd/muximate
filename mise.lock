@@ -137,7 +137,7 @@ version = "21.2.4"
 backend = "npm:@commitlint/config-conventional"
 
 [[tools."npm:markdownlint-cli"]]
-version = "0.50.0"
+version = "0.50.1"
 backend = "npm:markdownlint-cli"
 
 [[tools.pre-commit]]
