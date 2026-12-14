@@ -143,6 +143,7 @@ backend = "npm:markdownlint-cli"
 [[tools.pre-commit]]
 version = "4.7.0"
 backend = "aqua:pre-commit/pre-commit"
+unsupported_platforms = ["windows-x64"]
 
 [tools.pre-commit.options]
 "vars.backend" = "aqua:pre-commit/pre-commit"
